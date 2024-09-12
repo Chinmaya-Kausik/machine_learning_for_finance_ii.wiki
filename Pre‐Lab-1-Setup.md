@@ -1,4 +1,4 @@
-To be ready for the first lab, please ensure you have the following tools installed. Due to the short notice, we will take some time at the beginning of the lab to make sure that everyone gets these tools going. This page has the links and quick instructions to set up your environment.
+In Lab 1, we will cover Python Basics, NumPy, Matplotlib, Pandas. To be ready for the first lab, please ensure you have the following tools installed. Due to the short notice, we will take some time at the beginning of the lab to make sure that everyone gets these tools going. This page has the links and quick instructions to set up your environment.
 
 ### 1. Install Visual Studio Code (VS Code)
 - Strongly recommended if you are not already committed to an IDE.
