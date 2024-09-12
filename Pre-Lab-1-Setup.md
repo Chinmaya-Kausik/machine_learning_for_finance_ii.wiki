@@ -10,9 +10,10 @@ In Lab 1, we will cover Python Basics, NumPy, Matplotlib, Pandas. To be ready fo
 - [Download Miniconda](https://docs.conda.io/en/latest/miniconda.html) (choose the **Python 3.11** version)
 
 ### 3. Install VS Code Extensions
-Once VS Code is installed, add these extensions:
-- [Python Extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
-- [Jupyter Extension](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
+Once VS Code is installed, add these extensions (see instructions [here](https://code.visualstudio.com/docs/editor/extension-marketplace)):
+- Python Extension
+- Jupyter Extension
+- GitHub Repositories Extension
 
 ### 4. Create a Conda Environment and Install Packages
 After installing Miniconda:
