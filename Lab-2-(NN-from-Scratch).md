@@ -1,15 +1,19 @@
-## Data
-MNIST - Images of handwritten numbers.
+## What was covered
 
-## Task
-Classify images as one of [0, ... 9]
+1. Pandas basics and a small finance example
+2. Started coding a neural network and backprop trainer from scratch in numpy.
 
-## Code structure
-### Helper functions
-Vectorize output, sigmoid functions
+## Details for coding neural networks from scratch
 
-### Cost/Loss functions
-Quadratic and Cross-Entropy Loss
+### Task
+1. Classify images of numbers as one of [0, ... 9]
+2. **Data:** MNIST - Images of handwritten numbers.
 
-### Class Network
-Holds everything - backprop function, weight update function, cost and accuracy calculation, etc
+### Plan
+1. Use one-hot representations to represent classes. That is, represent number j as a vector $e_j$ that is zero everywhere except index j.
+2. The neural network will output a vector [p(0), p(1), ... p(9)], which will be a vector of probabilities that the image represents number j.
+
+### Code structure
+1. **Helper functions**: Vectorize output, sigmoid functions
+2. **Cost/Loss functions:** Quadratic and Cross-Entropy Loss
+3. **A class called Network**: Holds everything - backprop function, weight update function, cost and accuracy calculation, etc
