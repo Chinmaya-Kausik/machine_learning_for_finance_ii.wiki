@@ -6,7 +6,7 @@
 ## Details for coding neural networks from scratch
 
 ### Task
-1. Classify images of numbers as one of [0, ... 9]
+1. **Aim:** Classify images of numbers as one of [0, ... 9]
 2. **Data:** MNIST - Images of handwritten numbers.
 
 ### Plan
@@ -14,6 +14,6 @@
 2. The neural network will output a vector [p(0), p(1), ... p(9)], which will be a vector of probabilities that the image represents number j.
 
 ### Code structure
-1. **Helper functions**: Vectorize output, sigmoid functions
-2. **Cost/Loss functions:** Quadratic and Cross-Entropy Loss
-3. **A class called Network**: Holds everything - backprop function, weight update function, cost and accuracy calculation, etc
+1. **Helper functions:** Vectorize output (to get $e_j$ from j), the sigmoid activation function and its derivative sigmoid_prime.
+2. **Cost/Loss functions:** Quadratic and Cross-Entropy Loss.
+3. **A class called Network**: Holds everything - backprop function, weight update function, cost and accuracy calculation, etc.
